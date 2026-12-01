@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Fazermen
-- 👀 I’m interested in Java, Pascal ABC NET, Delphi programming learning curve.
+- 👀 I’m interested in Java, Pascal ABC NET, Vibe Coding programming learning curve.
 - 🌱 I’m currently learning JAVA
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me e-mail: fazerovod@gmail.com
